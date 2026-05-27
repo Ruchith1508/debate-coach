@@ -190,7 +190,3 @@ curl -X POST http://localhost:8000/debate/start \
 Built as a portfolio project to demonstrate multi-agent LLM orchestration.
 
 ---
-
-## License
-
-MIT
