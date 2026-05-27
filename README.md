@@ -188,5 +188,3 @@ curl -X POST http://localhost:8000/debate/start \
 
 **Ruchith Reddy Parnem**  
 Built as a portfolio project to demonstrate multi-agent LLM orchestration.
-
----
